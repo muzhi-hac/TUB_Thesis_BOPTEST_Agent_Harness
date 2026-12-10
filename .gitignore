@@ -1,0 +1,10 @@
+# Data from the chair (not versioned)
+06_Data/*
+!06_Data/README.md
+
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
