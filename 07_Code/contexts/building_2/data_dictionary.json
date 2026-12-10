@@ -1,0 +1,175 @@
+{
+ "time": {
+  "description": "Each row is the state at the END of a one-hour simulation step"
+ },
+ "columns": {
+  "InternalGainsCon[1]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsLat[1]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsRad[1]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "LowerSetp[1]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "Occupancy[1]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "T_out": {
+   "unit": "degC",
+   "description": "Outdoor dry-bulb temperature (model input, = outdoor_temperature_c)"
+  },
+  "T_out_24h": {
+   "unit": "degC",
+   "description": "Trailing 24 h mean of outdoor dry-bulb temperature (model input)"
+  },
+  "T_out_6h": {
+   "unit": "degC",
+   "description": "Trailing 6 h mean of outdoor dry-bulb temperature (model input)"
+  },
+  "UpperSetp[1]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "cool_setpoint": {
+   "unit": "K",
+   "description": "Upper comfort temperature bound, mean over zones (model input)"
+  },
+  "global_horizontal_solar_w_m2": {
+   "unit": "W/m2",
+   "description": "Global horizontal solar irradiance"
+  },
+  "heat_setpoint": {
+   "unit": "K",
+   "description": "Lower comfort temperature bound, mean over zones (model input)"
+  },
+  "heating_kw": {
+   "unit": "kW",
+   "description": "Total heating thermal power delivered by the HVAC system"
+  },
+  "hour": {
+   "unit": "h",
+   "description": "Hour of day at the start of the hourly interval (0-23) (model input)"
+  },
+  "hvac_electric_kw": {
+   "unit": "kW",
+   "description": "Total HVAC electrical power"
+  },
+  "occupancy": {
+   "unit": "people",
+   "description": "Number of occupants, summed over zones (model input)"
+  },
+  "outdoor_relative_humidity_pct": {
+   "unit": "%",
+   "description": "Outdoor relative humidity"
+  },
+  "outdoor_temperature_c": {
+   "unit": "degC",
+   "description": "Outdoor dry-bulb temperature"
+  },
+  "oveFan_u": {
+   "unit": "1",
+   "description": "Applied control signal: Integer signal to control the heat pump evaporator fan either on or off",
+   "min": 0,
+   "max": 1
+  },
+  "oveHeaPumY_u": {
+   "unit": "1",
+   "description": "Applied control signal: Heat pump modulating signal for compressor speed between 0 (not working) and 1 (working at maximum capacity)",
+   "min": 0,
+   "max": 1
+  },
+  "ovePum_u": {
+   "unit": "1",
+   "description": "Applied control signal: Integer signal to control the emission circuit pump either on or off",
+   "min": 0,
+   "max": 1
+  },
+  "oveTSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone operative temperature setpoint",
+   "min": 278.15,
+   "max": 308.15
+  },
+  "reaCO2RooAir_y": {
+   "unit": "ppm",
+   "description": "CO2 concentration in the zone"
+  },
+  "reaCOP_y": {
+   "unit": "1",
+   "description": "Heat pump COP"
+  },
+  "reaPFan_y": {
+   "unit": "W",
+   "description": "Electrical power of the heat pump evaporator fan"
+  },
+  "reaPHeaPum_y": {
+   "unit": "W",
+   "description": "Heat pump electrical power"
+  },
+  "reaPPumEmi_y": {
+   "unit": "W",
+   "description": "Emission circuit pump electrical power"
+  },
+  "reaQFloHea_y": {
+   "unit": "W",
+   "description": "Floor heating thermal power released to the zone"
+  },
+  "reaQHeaPumCon_y": {
+   "unit": "W",
+   "description": "Heat pump thermal power exchanged in the condenser"
+  },
+  "reaQHeaPumEva_y": {
+   "unit": "W",
+   "description": "Heat pump thermal power exchanged in the evaporator"
+  },
+  "reaTRet_y": {
+   "unit": "K",
+   "description": "Return water temperature from radiant floor"
+  },
+  "reaTSetCoo_y": {
+   "unit": "K",
+   "description": "Zone operative temperature setpoint for cooling"
+  },
+  "reaTSetHea_y": {
+   "unit": "K",
+   "description": "Zone operative temperature setpoint for heating"
+  },
+  "reaTSup_y": {
+   "unit": "K",
+   "description": "Supply water temperature to radiant floor"
+  },
+  "reaTZon_y": {
+   "unit": "K",
+   "description": "Zone operative temperature"
+  },
+  "rh": {
+   "unit": "%",
+   "description": "Outdoor relative humidity (model input, = outdoor_relative_humidity_pct)"
+  },
+  "solar": {
+   "unit": "W/m2",
+   "description": "Global horizontal solar irradiance (model input, = global_horizontal_solar_w_m2)"
+  },
+  "solar_6h": {
+   "unit": "W/m2",
+   "description": "Trailing 6 h mean of global horizontal solar irradiance (model input)"
+  },
+  "wind": {
+   "unit": "m/s",
+   "description": "Wind speed (model input, = wind_speed_m_s)"
+  },
+  "wind_speed_m_s": {
+   "unit": "m/s",
+   "description": "Wind speed"
+  }
+ }
+}

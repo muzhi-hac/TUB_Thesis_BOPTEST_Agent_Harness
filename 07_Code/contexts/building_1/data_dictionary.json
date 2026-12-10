@@ -1,0 +1,545 @@
+{
+ "time": {
+  "description": "Each row is the state at the END of a one-hour simulation step"
+ },
+ "columns": {
+  "InternalGainsCon[cor]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsCon[eas]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsCon[nor]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsCon[sou]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsCon[wes]": {
+   "unit": "W",
+   "description": "Convective internal gains of zone"
+  },
+  "InternalGainsLat[cor]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsLat[eas]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsLat[nor]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsLat[sou]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsLat[wes]": {
+   "unit": "W",
+   "description": "Latent internal gains of zone"
+  },
+  "InternalGainsRad[cor]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "InternalGainsRad[eas]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "InternalGainsRad[nor]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "InternalGainsRad[sou]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "InternalGainsRad[wes]": {
+   "unit": "W",
+   "description": "Radiative internal gains of zone"
+  },
+  "LowerSetp[cor]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "LowerSetp[eas]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "LowerSetp[nor]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "LowerSetp[sou]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "LowerSetp[wes]": {
+   "unit": "K",
+   "description": "Lower temperature set point for thermal comfort of zone"
+  },
+  "Occupancy[cor]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "Occupancy[eas]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "Occupancy[nor]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "Occupancy[sou]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "Occupancy[wes]": {
+   "unit": "number of people",
+   "description": "Number of occupants of zone"
+  },
+  "T_out": {
+   "unit": "degC",
+   "description": "Outdoor dry-bulb temperature (model input, = outdoor_temperature_c)"
+  },
+  "T_out_24h": {
+   "unit": "degC",
+   "description": "Trailing 24 h mean of outdoor dry-bulb temperature (model input)"
+  },
+  "T_out_6h": {
+   "unit": "degC",
+   "description": "Trailing 6 h mean of outdoor dry-bulb temperature (model input)"
+  },
+  "UpperSetp[cor]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "UpperSetp[eas]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "UpperSetp[nor]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "UpperSetp[sou]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "UpperSetp[wes]": {
+   "unit": "K",
+   "description": "Upper temperature set point for thermal comfort of zone"
+  },
+  "chi_reaFloSup_y": {
+   "unit": "m3/s",
+   "description": "Supply water flow rate of chiller"
+  },
+  "chi_reaPChi_y": {
+   "unit": "W",
+   "description": "Electric power consumed by chiller"
+  },
+  "chi_reaPPumDis_y": {
+   "unit": "W",
+   "description": "Electric power consumed by chilled water distribution pump"
+  },
+  "chi_reaTRet_y": {
+   "unit": "K",
+   "description": "Return water temperature of chiller"
+  },
+  "chi_reaTSup_y": {
+   "unit": "K",
+   "description": "Supply water temperature of chiller"
+  },
+  "cool_setpoint": {
+   "unit": "K",
+   "description": "Upper comfort temperature bound, mean over zones (model input)"
+  },
+  "cooling_kw": {
+   "unit": "kW",
+   "description": "Total cooling thermal power delivered by the HVAC system"
+  },
+  "global_horizontal_solar_w_m2": {
+   "unit": "W/m2",
+   "description": "Global horizontal solar irradiance"
+  },
+  "heaPum_reaFloSup_y": {
+   "unit": "m3/s",
+   "description": "Supply water flow rate of heat pump"
+  },
+  "heaPum_reaPHeaPum_y": {
+   "unit": "W",
+   "description": "Electric power consumed by heat pump"
+  },
+  "heaPum_reaPPumDis_y": {
+   "unit": "W",
+   "description": "Electric power consumed by hot water distribution pump"
+  },
+  "heaPum_reaTRet_y": {
+   "unit": "K",
+   "description": "Return water temperature of heat pump"
+  },
+  "heaPum_reaTSup_y": {
+   "unit": "K",
+   "description": "Supply water temperature of heat pump"
+  },
+  "heat_setpoint": {
+   "unit": "K",
+   "description": "Lower comfort temperature bound, mean over zones (model input)"
+  },
+  "heating_kw": {
+   "unit": "kW",
+   "description": "Total heating thermal power delivered by the HVAC system"
+  },
+  "hour": {
+   "unit": "h",
+   "description": "Hour of day at the start of the hourly interval (0-23) (model input)"
+  },
+  "hvac_electric_kw": {
+   "unit": "kW",
+   "description": "Total HVAC electrical power"
+  },
+  "hvac_oveAhu_TSupSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Supply air temperature setpoint for AHU",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveAhu_dpSet_u": {
+   "unit": "Pa",
+   "description": "Applied control signal: Supply duct pressure setpoint for AHU",
+   "min": 50,
+   "max": 410
+  },
+  "hvac_oveAhu_yCoo_u": {
+   "unit": "1",
+   "description": "Applied control signal: Cooling coil valve control signal for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yFan_u": {
+   "unit": "1",
+   "description": "Applied control signal: Supply fan speed setpoint for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Heating coil valve control signal for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yOA_u": {
+   "unit": "1",
+   "description": "Applied control signal: Outside air damper position setpoint for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yPumCoo_u": {
+   "unit": "1",
+   "description": "Applied control signal: Cooling coil pump control signal for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yPumHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Heating coil pump control signal for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveAhu_yRet_u": {
+   "unit": "1",
+   "description": "Applied control signal: Return air damper position setpoint for AHU",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActCor_yDam_u": {
+   "unit": "1",
+   "description": "Applied control signal: Damper position setpoint for zone cor",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActCor_yReaHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Reheat control signal for zone cor",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActEas_yDam_u": {
+   "unit": "1",
+   "description": "Applied control signal: Damper position setpoint for zone eas",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActEas_yReaHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Reheat control signal for zone eas",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActNor_yDam_u": {
+   "unit": "1",
+   "description": "Applied control signal: Damper position setpoint for zone nor",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActNor_yReaHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Reheat control signal for zone nor",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActSou_yDam_u": {
+   "unit": "1",
+   "description": "Applied control signal: Damper position setpoint for zone sou",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActSou_yReaHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Reheat control signal for zone sou",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActWes_yDam_u": {
+   "unit": "1",
+   "description": "Applied control signal: Damper position setpoint for zone wes",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonActWes_yReaHea_u": {
+   "unit": "1",
+   "description": "Applied control signal: Reheat control signal for zone wes",
+   "min": 0,
+   "max": 1
+  },
+  "hvac_oveZonSupCor_TZonCooSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature cooling setpoint for zone cor",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupCor_TZonHeaSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature heating setpoint for zone cor",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupEas_TZonCooSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature cooling setpoint for zone eas",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupEas_TZonHeaSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature heating setpoint for zone eas",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupNor_TZonCooSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature cooling setpoint for zone nor",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupNor_TZonHeaSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature heating setpoint for zone nor",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupSou_TZonCooSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature cooling setpoint for zone sou",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupSou_TZonHeaSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature heating setpoint for zone sou",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupWes_TZonCooSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature cooling setpoint for zone wes",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_oveZonSupWes_TZonHeaSet_u": {
+   "unit": "K",
+   "description": "Applied control signal: Zone air temperature heating setpoint for zone wes",
+   "min": 285.15,
+   "max": 313.15
+  },
+  "hvac_reaAhu_PFanSup_y": {
+   "unit": "W",
+   "description": "Electrical power measurement of supply fan for AHU"
+  },
+  "hvac_reaAhu_PPumCoo_y": {
+   "unit": "W",
+   "description": "Electrical power measurement of cooling coil pump for AHU"
+  },
+  "hvac_reaAhu_PPumHea_y": {
+   "unit": "W",
+   "description": "Electrical power measurement of heating coil pump for AHU"
+  },
+  "hvac_reaAhu_TCooCoiRet_y": {
+   "unit": "K",
+   "description": "Cooling coil return water temperature measurement for AHU"
+  },
+  "hvac_reaAhu_TCooCoiSup_y": {
+   "unit": "K",
+   "description": "Cooling coil supply water temperature measurement for AHU"
+  },
+  "hvac_reaAhu_THeaCoiRet_y": {
+   "unit": "K",
+   "description": "Heating coil return water temperature measurement for AHU"
+  },
+  "hvac_reaAhu_THeaCoiSup_y": {
+   "unit": "K",
+   "description": "Heating coil supply water temperature measurement for AHU"
+  },
+  "hvac_reaAhu_TMix_y": {
+   "unit": "K",
+   "description": "Mixed air temperature measurement for AHU"
+  },
+  "hvac_reaAhu_TRet_y": {
+   "unit": "K",
+   "description": "Return air temperature measurement for AHU"
+  },
+  "hvac_reaAhu_TSup_y": {
+   "unit": "K",
+   "description": "Supply air temperature measurement for AHU"
+  },
+  "hvac_reaAhu_V_flow_ret_y": {
+   "unit": "m3/s",
+   "description": "Return air flowrate measurement for AHU"
+  },
+  "hvac_reaAhu_V_flow_sup_y": {
+   "unit": "m3/s",
+   "description": "Supply air flowrate measurement for AHU"
+  },
+  "hvac_reaAhu_dp_sup_y": {
+   "unit": "Pa",
+   "description": "Discharge pressure of supply fan for AHU"
+  },
+  "hvac_reaZonCor_CO2Zon_y": {
+   "unit": "ppm",
+   "description": "Zone air CO2 measurement for zone cor"
+  },
+  "hvac_reaZonCor_TSup_y": {
+   "unit": "K",
+   "description": "Discharge air temperature to zone measurement for zone cor"
+  },
+  "hvac_reaZonCor_TZon_y": {
+   "unit": "K",
+   "description": "Zone air temperature measurement for zone cor"
+  },
+  "hvac_reaZonCor_V_flow_y": {
+   "unit": "m3/s",
+   "description": "Discharge air flowrate to zone measurement for zone cor"
+  },
+  "hvac_reaZonEas_CO2Zon_y": {
+   "unit": "ppm",
+   "description": "Zone air CO2 measurement for zone eas"
+  },
+  "hvac_reaZonEas_TSup_y": {
+   "unit": "K",
+   "description": "Discharge air temperature to zone measurement for zone eas"
+  },
+  "hvac_reaZonEas_TZon_y": {
+   "unit": "K",
+   "description": "Zone air temperature measurement for zone eas"
+  },
+  "hvac_reaZonEas_V_flow_y": {
+   "unit": "m3/s",
+   "description": "Discharge air flowrate to zone measurement for zone eas"
+  },
+  "hvac_reaZonNor_CO2Zon_y": {
+   "unit": "ppm",
+   "description": "Zone air CO2 measurement for zone nor"
+  },
+  "hvac_reaZonNor_TSup_y": {
+   "unit": "K",
+   "description": "Discharge air temperature to zone measurement for zone nor"
+  },
+  "hvac_reaZonNor_TZon_y": {
+   "unit": "K",
+   "description": "Zone air temperature measurement for zone nor"
+  },
+  "hvac_reaZonNor_V_flow_y": {
+   "unit": "m3/s",
+   "description": "Discharge air flowrate to zone measurement for zone nor"
+  },
+  "hvac_reaZonSou_CO2Zon_y": {
+   "unit": "ppm",
+   "description": "Zone air CO2 measurement for zone sou"
+  },
+  "hvac_reaZonSou_TSup_y": {
+   "unit": "K",
+   "description": "Discharge air temperature to zone measurement for zone sou"
+  },
+  "hvac_reaZonSou_TZon_y": {
+   "unit": "K",
+   "description": "Zone air temperature measurement for zone sou"
+  },
+  "hvac_reaZonSou_V_flow_y": {
+   "unit": "m3/s",
+   "description": "Discharge air flowrate to zone measurement for zone sou"
+  },
+  "hvac_reaZonWes_CO2Zon_y": {
+   "unit": "ppm",
+   "description": "Zone air CO2 measurement for zone wes"
+  },
+  "hvac_reaZonWes_TSup_y": {
+   "unit": "K",
+   "description": "Discharge air temperature to zone measurement for zone wes"
+  },
+  "hvac_reaZonWes_TZon_y": {
+   "unit": "K",
+   "description": "Zone air temperature measurement for zone wes"
+  },
+  "hvac_reaZonWes_V_flow_y": {
+   "unit": "m3/s",
+   "description": "Discharge air flowrate to zone measurement for zone wes"
+  },
+  "occupancy": {
+   "unit": "people",
+   "description": "Number of occupants, summed over zones (model input)"
+  },
+  "outdoor_relative_humidity_pct": {
+   "unit": "%",
+   "description": "Outdoor relative humidity"
+  },
+  "outdoor_temperature_c": {
+   "unit": "degC",
+   "description": "Outdoor dry-bulb temperature"
+  },
+  "rh": {
+   "unit": "%",
+   "description": "Outdoor relative humidity (model input, = outdoor_relative_humidity_pct)"
+  },
+  "solar": {
+   "unit": "W/m2",
+   "description": "Global horizontal solar irradiance (model input, = global_horizontal_solar_w_m2)"
+  },
+  "solar_6h": {
+   "unit": "W/m2",
+   "description": "Trailing 6 h mean of global horizontal solar irradiance (model input)"
+  },
+  "wind": {
+   "unit": "m/s",
+   "description": "Wind speed (model input, = wind_speed_m_s)"
+  },
+  "wind_speed_m_s": {
+   "unit": "m/s",
+   "description": "Wind speed"
+  }
+ }
+}

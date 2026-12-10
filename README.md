@@ -20,13 +20,12 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 - [x] First LightGBM quantile baseline, office, old split → [`07_Code/baseline/results_2026-11-19.md`](07_Code/baseline/results_2026-11-19.md)
 - [x] LightGBM baseline under the new split, both buildings, coverage reported for all / active / inactive hours → [`07_Code/experiments/results/lightgbm_2026-12-10_summary.md`](07_Code/experiments/results/lightgbm_2026-12-10_summary.md)
 - [x] Interval calibration on validation (CQR; global vs. grouped by predicted activity), both buildings, all loads → same file
-
-**Planned for the meeting on 14.12. – will be uploaded here after verification**
-- [x] Context split: data dictionary vs. building knowledge (from `knowledge.json`)
-- [x] Fault injection plan via BOPTEST override points (`*_u` / `*_activate`)
+- [x] Context split: data dictionary vs. building knowledge, with leak check → [`docs/context_split.md`](docs/context_split.md), `07_Code/src/context_builder.py`
+- [x] Fault injection plan via BOPTEST override points (draft for discussion) → [`docs/fault_injection_plan.md`](docs/fault_injection_plan.md)
 
 **Open**
 - [ ] Data audit, third building (waiting for data)
+- [ ] Faulty simulation runs and labelled anomaly set (depends on the fault plan)
 
 ### Later phases
 
@@ -43,7 +42,8 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 | Path | Content |
 |---|---|
 | `06_Data/` | BOPTEST data from the chair (**not included**, see `06_Data/README.md`) |
-| `07_Code/src/` | Reusable pipeline code: `splits.py`, `features.py`, `metrics.py`, `calibration.py` |
+| `07_Code/src/` | Reusable pipeline code: `splits.py`, `features.py`, `metrics.py`, `calibration.py`, `context_builder.py` |
+| `07_Code/contexts/` | Generated LLM context files per building |
 | `07_Code/experiments/` | Experiment scripts and results |
 | `07_Code/tests/` | pytest tests |
 | `07_Code/data_audit/` | Audit scripts |

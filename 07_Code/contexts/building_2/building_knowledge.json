@@ -1,0 +1,38 @@
+{
+ "building": {
+  "use": "residential",
+  "scope": "single thermal zone representing a dwelling in Brussels",
+  "floor_area_m2": 192,
+  "floor_area_basis": "12 m by 16 m model plan",
+  "zone_height_m": 2.7,
+  "south_window_area_m2": 24
+ },
+ "hvac": {
+  "distribution": "Hydronic floor heating",
+  "heating": "Modulating air-to-water heat pump",
+  "nominal_heating_capacity_kw": 15,
+  "active_cooling": false
+ },
+ "baseline_control": {
+  "rule": "The PI controller modulates the compressor to track the zone operative temperature setpoint. The circulation pump and evaporator fan operate with the heat pump."
+ },
+ "load_composition": {
+  "heating_kw": {
+   "meaning": "Heat pump condenser thermal power",
+   "computed_from": [
+    "reaQHeaPumCon_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  },
+  "cooling_kw": "not available in this building",
+  "hvac_electric_kw": {
+   "meaning": "Heat pump, evaporator fan, and circulation pump electricity",
+   "computed_from": [
+    "reaPHeaPum_y",
+    "reaPFan_y",
+    "reaPPumEmi_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  }
+ }
+}

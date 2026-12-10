@@ -1,0 +1,66 @@
+{
+ "building": {
+  "use": "office",
+  "scope": "middle floor of a medium office building in Chicago",
+  "floor_area_m2": 1662.66,
+  "zones": [
+   "cor",
+   "nor",
+   "sou",
+   "eas",
+   "wes"
+  ],
+  "zone_height_m": 2.74,
+  "perimeter_window_to_wall_ratio": 0.33,
+  "weather": "Chicago O'Hare TMY3"
+ },
+ "hvac": {
+  "distribution": "Single-duct variable air volume with terminal reheat",
+  "heating": "Air-to-water heat pump serving the air handler and zone reheat coils",
+  "cooling": "Air-cooled chiller serving the air-handler cooling coil",
+  "heat_pump_design_load_kw": 122,
+  "chiller_design_load_kw": 101
+ },
+ "baseline_control": {
+  "occupied_hvac_hours_daily": [
+   "06:00",
+   "19:00"
+  ],
+  "occupied_heating_setpoint_c": 20,
+  "occupied_cooling_setpoint_c": 24,
+  "warmup_rule": "Warm-up can start in the 30 minutes before occupied hours when the mean zone temperature is below the occupied heating setpoint."
+ },
+ "load_composition": {
+  "heating_kw": {
+   "meaning": "Hot-water thermal power supplied at the heat pump",
+   "computed_from": [
+    "heaPum_reaFloSup_y",
+    "heaPum_reaTSup_y",
+    "heaPum_reaTRet_y"
+   ],
+   "formula": "density * specific_heat * volume_flow * (hot - cold) / 1000"
+  },
+  "cooling_kw": {
+   "meaning": "Chilled-water thermal power at the chiller",
+   "computed_from": [
+    "chi_reaFloSup_y",
+    "chi_reaTRet_y",
+    "chi_reaTSup_y"
+   ],
+   "formula": "density * specific_heat * volume_flow * (hot - cold) / 1000"
+  },
+  "hvac_electric_kw": {
+   "meaning": "Sum of modeled HVAC component electrical powers",
+   "computed_from": [
+    "chi_reaPChi_y",
+    "chi_reaPPumDis_y",
+    "heaPum_reaPHeaPum_y",
+    "heaPum_reaPPumDis_y",
+    "hvac_reaAhu_PFanSup_y",
+    "hvac_reaAhu_PPumCoo_y",
+    "hvac_reaAhu_PPumHea_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  }
+ }
+}
