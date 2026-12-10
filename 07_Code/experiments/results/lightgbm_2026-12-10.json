@@ -1,0 +1,141 @@
+{
+ "env": {
+  "python": "3.12.3",
+  "machine": "x86_64",
+  "lightgbm": "4.7.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5"
+ },
+ "cqr_params": {
+  "office_multizone_office_simple_air": {
+   "heating_kw/sym": {
+    "method": "sym",
+    "q": 0.0005685370779792316
+   },
+   "heating_kw/asym": {
+    "method": "asym",
+    "q_lo": 0.0005019776708330868,
+    "q_hi": 0.000616860142539893
+   },
+   "heating_kw/asym_grp": {
+    "method": "asym_grp",
+    "threshold": 0.5,
+    "active": {
+     "method": "asym",
+     "q_lo": 0.5608748991391383,
+     "q_hi": 2.35624641847998,
+     "n_val": 385
+    },
+    "inactive": {
+     "method": "asym",
+     "q_lo": 0.0003881281029194201,
+     "q_hi": 0.0004896742762365625,
+     "n_val": 1487
+    }
+   },
+   "cooling_kw/sym": {
+    "method": "sym",
+    "q": 9.156458208380708e-05
+   },
+   "cooling_kw/asym": {
+    "method": "asym",
+    "q_lo": 0.00017026033012665647,
+    "q_hi": 5.643462028072263e-05
+   },
+   "cooling_kw/asym_grp": {
+    "method": "asym_grp",
+    "threshold": 0.5,
+    "active": {
+     "method": "asym",
+     "q_lo": 0.8484913990286564,
+     "q_hi": 2.0119436897412157,
+     "n_val": 552
+    },
+    "inactive": {
+     "method": "asym",
+     "q_lo": 4.5508354246227335e-05,
+     "q_hi": -9.019856635787574e-05,
+     "n_val": 1320
+    }
+   },
+   "hvac_electric_kw/sym": {
+    "method": "sym",
+    "q": 0.07834067944636924
+   },
+   "hvac_electric_kw/asym": {
+    "method": "asym",
+    "q_lo": 0.02500432080196313,
+    "q_hi": 0.2695945322290312
+   },
+   "hvac_electric_kw/asym_grp": {
+    "method": "asym_grp",
+    "threshold": 0.5,
+    "active": {
+     "method": "asym",
+     "q_lo": 0.4329667835316,
+     "q_hi": 0.8568848815102768,
+     "n_val": 939
+    },
+    "inactive": {
+     "method": "asym",
+     "q_lo": 0.00018985874780357817,
+     "q_hi": 1.5570206539625153e-05,
+     "n_val": 933
+    }
+   }
+  },
+  "residential_bestest_hydronic_heat_pump": {
+   "heating_kw/sym": {
+    "method": "sym",
+    "q": 0.0
+   },
+   "heating_kw/asym": {
+    "method": "asym",
+    "q_lo": 0.0,
+    "q_hi": 0.005894985753152504
+   },
+   "heating_kw/asym_grp": {
+    "method": "asym_grp",
+    "threshold": 0.5,
+    "active": {
+     "method": "asym",
+     "q_lo": 0.305730633661617,
+     "q_hi": 0.18814622966800876,
+     "n_val": 933
+    },
+    "inactive": {
+     "method": "asym",
+     "q_lo": 0.0,
+     "q_hi": 0.0,
+     "n_val": 939
+    }
+   },
+   "hvac_electric_kw/sym": {
+    "method": "sym",
+    "q": 0.0
+   },
+   "hvac_electric_kw/asym": {
+    "method": "asym",
+    "q_lo": 0.0,
+    "q_hi": 0.007954949120022814
+   },
+   "hvac_electric_kw/asym_grp": {
+    "method": "asym_grp",
+    "threshold": 0.5,
+    "active": {
+     "method": "asym",
+     "q_lo": 0.026150776066174997,
+     "q_hi": 0.04492544188035508,
+     "n_val": 856
+    },
+    "inactive": {
+     "method": "asym",
+     "q_lo": 0.0,
+     "q_hi": 0.0,
+     "n_val": 1016
+    }
+   }
+  }
+ },
+ "active_threshold_kw": 0.5
+}

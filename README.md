@@ -18,12 +18,12 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 - [x] Data audit, residential → [`docs/data_audit_residential.md`](docs/data_audit_residential.md)
 - [x] Blocked train / validation / test split with 24 h buffers, 7 tests passing → [`docs/split_design.md`](docs/split_design.md), `07_Code/src/splits.py`
 - [x] First LightGBM quantile baseline, office, old split → [`07_Code/baseline/results_2026-11-19.md`](07_Code/baseline/results_2026-11-19.md)
+- [x] LightGBM baseline under the new split, both buildings, coverage reported for all / active / inactive hours → [`07_Code/experiments/results/lightgbm_2026-12-10_summary.md`](07_Code/experiments/results/lightgbm_2026-12-10_summary.md)
+- [x] Interval calibration on validation (CQR; global vs. grouped by predicted activity), both buildings, all loads → same file
 
 **Planned for the meeting on 14.12. – will be uploaded here after verification**
 - [x] Context split: data dictionary vs. building knowledge (from `knowledge.json`)
-- [x] LightGBM baseline under the new split, both buildings, coverage reported for all / active / inactive hours
 - [x] Fault injection plan via BOPTEST override points (`*_u` / `*_activate`)
-- [x] Interval calibration on validation (CQR), at least one building and load
 
 **Open**
 - [ ] Data audit, third building (waiting for data)
@@ -43,7 +43,8 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 | Path | Content |
 |---|---|
 | `06_Data/` | BOPTEST data from the chair (**not included**, see `06_Data/README.md`) |
-| `07_Code/src/` | Reusable pipeline code (`splits.py`) |
+| `07_Code/src/` | Reusable pipeline code: `splits.py`, `features.py`, `metrics.py`, `calibration.py` |
+| `07_Code/experiments/` | Experiment scripts and results |
 | `07_Code/tests/` | pytest tests |
 | `07_Code/data_audit/` | Audit scripts |
 | `07_Code/baseline/` | First LightGBM quantile baseline |
@@ -58,4 +59,5 @@ pip install -r requirements.txt
 # put the data into 06_Data/ (see 06_Data/README.md), then:
 python -m pytest 07_Code/tests -v
 python 07_Code/plots/plot_split_timeline.py
+python 07_Code/experiments/run_lightgbm.py
 ```
