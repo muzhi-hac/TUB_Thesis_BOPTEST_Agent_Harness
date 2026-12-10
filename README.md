@@ -13,15 +13,20 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 
 ### Month 1 – data preparation (current)
 
+**Done**
 - [x] Data audit, office → [`docs/data_audit_office.md`](docs/data_audit_office.md)
 - [x] Data audit, residential → [`docs/data_audit_residential.md`](docs/data_audit_residential.md)
-- [ ] Data audit, third building (waiting for data)
 - [x] Blocked train / validation / test split with 24 h buffers, 7 tests passing → [`docs/split_design.md`](docs/split_design.md), `07_Code/src/splits.py`
 - [x] First LightGBM quantile baseline, office, old split → [`07_Code/baseline/results_2026-11-19.md`](07_Code/baseline/results_2026-11-19.md)
-- [ ] Context split: data dictionary vs. building knowledge (from `knowledge.json`)
-- [ ] LightGBM baseline under the new split, both buildings, coverage reported for all / active / inactive hours
-- [ ] Interval calibration on validation (conformalized quantile regression)
-- [ ] Fault injection plan via BOPTEST override points (`*_u` / `*_activate`)
+
+**Planned for the meeting on 14.12. – will be uploaded here after verification**
+- [x] Context split: data dictionary vs. building knowledge (from `knowledge.json`)
+- [x] LightGBM baseline under the new split, both buildings, coverage reported for all / active / inactive hours
+- [x] Fault injection plan via BOPTEST override points (`*_u` / `*_activate`)
+- [x] Interval calibration on validation (CQR), at least one building and load
+
+**Open**
+- [ ] Data audit, third building (waiting for data)
 
 ### Later phases
 
