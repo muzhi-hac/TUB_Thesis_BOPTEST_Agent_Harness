@@ -62,3 +62,22 @@ def apply(params, p10, p50, p90):
     p10 = np.clip(np.minimum(p10, p50), 0, None)
     p90 = np.maximum(p90, p50)
     return p10, p50, p90
+
+
+def grouped(y, predictions, threshold, blocks=None):
+    """Out-of-block calibration for validation. Also return frozen all-val parameters."""
+    y, P = np.asarray(y), np.asarray(predictions)
+    def estimate(mask):
+        return fit(y[mask], P[mask, 0], P[mask, 2], "asym_grp",
+                   p50_val=P[mask, 1], threshold=threshold)
+    params = estimate(slice(None))
+    if blocks is None:
+        return params
+    blocks = np.asarray(blocks)
+    if len(np.unique(blocks)) < 2 or len(blocks) != len(y):
+        raise ValueError("Need at least two aligned calibration blocks")
+    out = np.empty_like(P, dtype=float)
+    for b in np.unique(blocks):
+        mask = blocks == b
+        out[mask] = np.column_stack(apply(estimate(~mask), *P[mask].T))
+    return out, params

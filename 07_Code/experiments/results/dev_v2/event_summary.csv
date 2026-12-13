@@ -1,0 +1,17 @@
+rule,model,arm,active_alarm,within_24,recovery_only
+common,lightgbm,fault,21,16,0
+common,lightgbm,normal,5,0,0
+common,linear_qr,fault,6,0,0
+common,linear_qr,normal,0,0,0
+common,lstm,fault,18,15,0
+common,lstm,normal,5,3,2
+common,mlp,fault,15,12,0
+common,mlp,normal,3,0,0
+tuned,lightgbm,fault,15,9,0
+tuned,lightgbm,normal,0,0,0
+tuned,linear_qr,fault,9,3,3
+tuned,linear_qr,normal,0,0,0
+tuned,lstm,fault,13,9,0
+tuned,lstm,normal,1,1,1
+tuned,mlp,fault,11,6,1
+tuned,mlp,normal,3,0,0

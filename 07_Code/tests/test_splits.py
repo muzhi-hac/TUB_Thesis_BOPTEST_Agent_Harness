@@ -10,6 +10,7 @@ REPO = Path(__file__).resolve().parents[2]  # 仓库根目录（Mac、Windows �
 sys.path.insert(0, str(REPO / "07_Code" / "src"))
 from splits import make_split_labels  # noqa: E402
 
+pytestmark = pytest.mark.chair_data
 DATA = REPO / "06_Data"
 BUILDINGS = {
     "residential": DATA

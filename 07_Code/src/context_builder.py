@@ -40,8 +40,8 @@ GENERIC_LOAD_DESCRIPTIONS = {
     "cooling_kw": "Total cooling thermal power delivered by the HVAC system",
     "hvac_electric_kw": "Total HVAC electrical power",
 }
-FORBIDDEN_PATTERNS = [r"fault", r"anomal", r"inject", r"overrid", r"overwrit", r"_activate",
-                      r"label", r"https?://"]
+FORBIDDEN_PATTERNS = [r"\bfault", r"\banomal", r"\binject", r"\boverrid", r"\boverwrit", r"_activate",
+                      r"\blabel", r"https?://"]   # word starts: "default" must not match
 
 
 def build_data_dictionary(k, csv_columns):

@@ -20,6 +20,7 @@ def load(folder):
     return k, header
 
 
+@pytest.mark.chair_data
 @pytest.mark.parametrize("folder", FOLDERS)
 def test_no_leaks_and_no_excluded_sections(folder):
     k, header = load(folder)
@@ -30,6 +31,7 @@ def test_no_leaks_and_no_excluded_sections(folder):
         assert "sources" not in ctx and "run" not in ctx
 
 
+@pytest.mark.chair_data
 @pytest.mark.parametrize("folder", FOLDERS)
 def test_dictionary_covers_model_inputs_and_loads(folder):
     import pandas as pd
@@ -42,6 +44,7 @@ def test_dictionary_covers_model_inputs_and_loads(folder):
         assert (load_name in dd["columns"]) == bool(spec)
 
 
+@pytest.mark.chair_data
 @pytest.mark.parametrize("folder", FOLDERS)
 def test_knowledge_only_in_enriched_context(folder):
     k, header = load(folder)

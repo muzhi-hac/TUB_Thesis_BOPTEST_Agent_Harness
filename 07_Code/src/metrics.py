@@ -28,6 +28,9 @@ def evaluate(y, p10, p50, p90, active_threshold):
     rmse = lambda a, b: np.sqrt(np.mean((a - b) ** 2))
     out = {
         "n": len(y),
+        "RMSE": float(rmse(y, p50)),
+        "width_all": float(np.mean(p90 - p10)),
+        "interval_score_80": float(np.mean(p90 - p10 + 10 * (np.maximum(p10-y, 0) + np.maximum(y-p90, 0)))) ,
         "active_share": float(act.mean()),
         "MAE": float(np.mean(np.abs(y - p50))),
         "CVRMSE_all": float(rmse(y, p50) / y.mean()) if y.mean() > 0 else np.nan,
