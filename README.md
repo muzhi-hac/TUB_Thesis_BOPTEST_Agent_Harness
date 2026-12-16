@@ -11,7 +11,7 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 
 ## Status
 
-**Meeting 14 December 2026:** brief [`docs/meeting_2026-12-14/WP1_Brief_EN.pdf`](docs/meeting_2026-12-14/WP1_Brief_EN.pdf) (Chinese version: [`WP1_Brief_CN.pdf`](docs/meeting_2026-12-14/WP1_Brief_CN.pdf)). All WP1 numbers are development results on validation data; no blind test has been scored.
+**Meeting 14 December 2026:** brief [`docs/meeting_2026-12-14/WP1_Brief_EN.pdf`](docs/meeting_2026-12-14/WP1_Brief_EN.pdf) (Chinese version: [`WP1_Brief_CN.pdf`](docs/meeting_2026-12-14/WP1_Brief_CN.pdf)). Meeting notes: [`Meeting_Notes_CN.md`](docs/meeting_2026-12-14/Meeting_Notes_CN.md) (Chinese). All WP1 numbers are development results on validation data; no blind test has been scored.
 
 ### Month 1 – data preparation
 
