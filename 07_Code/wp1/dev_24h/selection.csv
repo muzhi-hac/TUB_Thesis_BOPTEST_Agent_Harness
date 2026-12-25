@@ -1,0 +1,9 @@
+building,model,scheme,f1,min_day_specificity,diff_low,diff_high,tied,selected
+office,lstm,D,0.8535,0.9231,0.0000,0.0000,True,False
+office,lightgbm,D,0.8049,0.9359,-0.1416,0.0402,True,True
+office,mlp,D,0.8016,0.9316,-0.1131,0.0000,True,False
+office,linear_qr,D,0.7500,0.9103,-0.2949,0.0593,True,False
+residential,lightgbm,D,0.8031,0.9530,0.0000,0.0000,True,True
+residential,mlp,D,0.7945,0.9274,-0.0822,0.0584,True,False
+residential,lstm,D,0.7374,0.9231,-0.1368,-0.0028,False,False
+residential,linear_qr,D,0.6667,0.9487,-0.3919,0.0337,True,False

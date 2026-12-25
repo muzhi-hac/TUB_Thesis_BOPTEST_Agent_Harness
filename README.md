@@ -7,7 +7,7 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 |---|---|
 | WP1 | One base model per building and load (linear QR, LightGBM, MLP, LSTM) used for both 24 h forecasting and event-level anomaly detection; accuracy, interval quality and computational cost |
 | WP2 | LLM explanations with SHAP-only evidence vs. SHAP + non-numerical building knowledge |
-| WP3 | Vanilla tool-calling LLM agent vs. targeted harness mechanisms against its most frequent failure modes |
+| WP3 | Fixed query sequence (T0) vs. an LLM agent that chooses its own queries (T1), with the same budget |
 
 ## Status
 
@@ -39,21 +39,39 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 
 Skill = 1 − pinball loss / seasonal-naive pinball loss, validation data. Provisional candidate under the pre-set rule: MLP, with LightGBM kept as comparison.
 
-**To decide on 14 December**
-- [ ] Load vs. building weighting; whether alarm timeliness becomes a criterion
-- [ ] Count only in-fault confirmations; report recovery-only alarms separately
-- [ ] 32 paired interventions (8 types × 4 dates), half locked as a blind set
+This run used 11 inputs without load history. It is superseded by the 24-hour setting below.
+
+### WP1 with the common 24-hour history (development run, 25 December)
+
+- [x] All four families read load, outdoor temperature and solar radiation of the previous 24 hours plus hour and scheduled occupancy; they predict the next hour → `07_Code/experiments/wp1_compare.py`
+- [x] 14 more paired simulations: a second date for each intervention and three new faults (cooling valve stuck, duct pressure setpoint too high, evaporator fan always on) → `07_Code/boptest/dev_pairs_ext.py`
+- [x] Provisional family per building with a written rule → `07_Code/experiments/wp1_select.py`
+- [x] Multi-class classifier reference (random forest, logistic regression) with whole 28-day cycles held out → `07_Code/experiments/fault_classifier.py`
+- [x] Results tables → [`07_Code/wp1/`](07_Code/wp1/README.md)
+
+| Family | Skill (5 loads) | Coverage P10–P90, active | Office: sensitivity / specificity / F1 | Residential: sensitivity / specificity / F1 |
+|---|---|---|---|---|
+| LightGBM | 0.78 | 81% | 0.97 / 0.41 / 0.80 | 0.83 / 0.67 / 0.80 |
+| MLP | 0.79 | 80% | 0.89 / 0.56 / 0.80 | 0.90 / 0.48 / 0.79 |
+| LSTM | 0.80 | 81% | 0.97 / 0.59 / 0.85 | 0.80 / 0.48 / 0.74 |
+| Linear QR | 0.65 | 81% | 0.75 / 0.67 / 0.75 | 0.60 / 0.71 / 0.67 |
+
+Detection is counted in 96-hour windows (any load of the building): 12 fault and 9 fault-free windows in the office, 10 and 7 in the dwelling. LightGBM is the provisional choice in both buildings. In the office the LSTM has a higher F1, but a bootstrap over cycles cannot separate the two, and the rule then prefers the family with exact tree SHAP. The rule was written after seeing development results and has to be frozen before any test.
+
+Ablation: recent load values lower the prediction error, but in the dwelling they also bring more alarms in fault-free windows. The 24-hour history stays the common setting.
+
+These are development results on validation cycles. The test weeks have not been used.
 
 **Open**
 - [ ] Blind physical test set and final model lock
-- [ ] Alarm scoring and cost scripts for the paired runs (outputs included, scripts follow)
+- [ ] Cost measurements for the 24-hour setting
 - [ ] Data audit, third building (if needed)
 
 ### Later phases
 
-- [ ] WP2: evidence bundles; SHAP-only vs. knowledge-enriched explanations (pipeline prototyped, not in this repository yet)
-- [ ] WP3: tool package, vanilla agent, failure analysis, harness design (prototyped, not in this repository yet)
-- [ ] Held-out comparison of all agent configurations
+- [ ] WP2: SHAP-only vs. SHAP + building knowledge (development runs in progress, not in this repository yet)
+- [ ] WP3: fixed (T0) vs. agent-chosen queries (T1) (development runs in progress, not in this repository yet)
+- [ ] Held-out evaluation
 - [ ] Thesis writing
 
 ![Split timeline](docs/figures/split_timeline.png)
@@ -66,6 +84,7 @@ Skill = 1 − pinball loss / seasonal-naive pinball loss, validation data. Provi
 | `07_Code/src/` | Pipeline code: `splits.py`, `features.py`, `forecast_error.py`, `models.py`, `metrics.py`, `calibration.py`, `detection.py`, `synthetic_faults.py`, `wp1_bundle.py`, `context_builder.py` |
 | `07_Code/contexts/` | Generated LLM context files per building |
 | `07_Code/experiments/` | Experiment scripts and results |
+| `07_Code/wp1/` | WP1 results with the 24-hour history and the classifier reference |
 | `07_Code/boptest/` | BOPTEST reproduction check and paired fault runs |
 | `07_Code/tests/` | pytest tests (53) |
 | `07_Code/data_audit/` | Audit scripts |

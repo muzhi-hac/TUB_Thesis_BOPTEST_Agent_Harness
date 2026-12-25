@@ -1,0 +1,33 @@
+building,view,model,seed,split,macro_f1,fault_hours_correct,normal_hours_correct
+building_1,full,random_forest,0,cycle held out,0.7267,0.6357,1.0000
+building_1,full,random_forest,0,random hours,0.9978,0.9952,1.0000
+building_1,full,random_forest,1,cycle held out,0.6999,0.6083,1.0000
+building_1,full,random_forest,1,random hours,0.9972,0.9952,0.9995
+building_1,full,random_forest,2,cycle held out,0.7360,0.6464,1.0000
+building_1,full,random_forest,2,random hours,0.9978,0.9964,0.9995
+building_1,full,logistic,0,cycle held out,0.8456,0.8202,0.9423
+building_1,full,logistic,0,random hours,0.9682,0.9976,0.9637
+building_1,no_positions,random_forest,0,cycle held out,0.6983,0.6012,1.0000
+building_1,no_positions,random_forest,0,random hours,0.9968,0.9940,1.0000
+building_1,no_positions,random_forest,1,cycle held out,0.6920,0.5940,1.0000
+building_1,no_positions,random_forest,1,random hours,0.9968,0.9940,1.0000
+building_1,no_positions,random_forest,2,cycle held out,0.7015,0.6131,1.0000
+building_1,no_positions,random_forest,2,random hours,0.9984,0.9976,1.0000
+building_1,no_positions,logistic,0,cycle held out,0.8133,0.7774,0.9359
+building_1,no_positions,logistic,0,random hours,0.9659,0.9976,0.9615
+building_2,full,random_forest,0,cycle held out,0.6941,0.5914,0.9989
+building_2,full,random_forest,0,random hours,0.8914,0.8786,0.9690
+building_2,full,random_forest,1,cycle held out,0.7009,0.5986,0.9989
+building_2,full,random_forest,1,random hours,0.8979,0.8886,0.9696
+building_2,full,random_forest,2,cycle held out,0.6864,0.5843,0.9989
+building_2,full,random_forest,2,random hours,0.8886,0.8729,0.9701
+building_2,full,logistic,0,cycle held out,0.7759,0.7629,0.8921
+building_2,full,logistic,0,random hours,0.8661,0.9371,0.8910
+building_2,no_positions,random_forest,0,cycle held out,0.6597,0.5614,0.9984
+building_2,no_positions,random_forest,0,random hours,0.8887,0.8771,0.9669
+building_2,no_positions,random_forest,1,cycle held out,0.6551,0.5586,0.9989
+building_2,no_positions,random_forest,1,random hours,0.8939,0.8800,0.9690
+building_2,no_positions,random_forest,2,cycle held out,0.6547,0.5586,0.9984
+building_2,no_positions,random_forest,2,random hours,0.8861,0.8686,0.9701
+building_2,no_positions,logistic,0,cycle held out,0.7718,0.7700,0.8873
+building_2,no_positions,logistic,0,random hours,0.8644,0.9371,0.8889
