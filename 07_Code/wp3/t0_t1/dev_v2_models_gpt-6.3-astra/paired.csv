@@ -1,0 +1,6 @@
+comparison,metric,events,blocks,difference,ci_low,ci_high
+T1 - T0,verified,31,18,-0.0645,-0.1081,-0.0238
+T1 - T0,covered,31,18,-0.0645,-0.1078,-0.0238
+T1 - T0,correct,31,18,-0.1075,-0.1795,-0.0370
+T1 - T0,tokens,31,18,15295.4409,13329.6609,17300.1310
+T1 - T0,wall_s,31,18,112.4592,97.6846,129.1742

@@ -1,0 +1,4 @@
+condition,events,events_with_reference,ev_precision,ev_recall,ev_f1,mech_precision,mech_recall,mech_f1,physical,correct,verified,failed,tokens,wall_s
+wp2_control,31,18,0.7877,0.7068,0.7223,0.7753,0.8352,0.7984,0.9502,0.8925,1.0000,0.0000,8435.1398,40.7694
+wp2_knowledge,31,18,0.8309,0.7349,0.7505,0.6802,0.6890,0.6729,0.9527,0.7957,1.0000,0.0000,6791.8065,39.5934
+wp2_shap,31,18,0.8019,0.7667,0.7520,0.7883,0.8017,0.7718,0.9201,0.8065,1.0000,0.0000,6422.0215,39.4528

@@ -1,0 +1,5 @@
+building,model,fit_s,response_ms,peak_process_mb
+building_1,logistic,0.084,0.703,220.973
+building_1,random_forest,2.391,170.717,220.973
+building_2,logistic,0.281,0.752,220.973
+building_2,random_forest,2.367,173.252,220.973

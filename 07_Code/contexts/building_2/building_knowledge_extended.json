@@ -1,0 +1,59 @@
+{
+ "building": {
+  "use": "residential",
+  "scope": "single thermal zone representing a dwelling in Brussels",
+  "floor_area_m2": 192,
+  "floor_area_basis": "12 m by 16 m model plan",
+  "zone_height_m": 2.7,
+  "south_window_area_m2": 24
+ },
+ "hvac": {
+  "distribution": "Hydronic floor heating",
+  "heating": "Modulating air-to-water heat pump",
+  "nominal_heating_capacity_kw": 15,
+  "active_cooling": false
+ },
+ "baseline_control": {
+  "rule": "The PI controller modulates the compressor to track the zone operative temperature setpoint. The circulation pump and evaporator fan operate with the heat pump."
+ },
+ "load_composition": {
+  "heating_kw": {
+   "meaning": "Heat pump condenser thermal power",
+   "computed_from": [
+    "reaQHeaPumCon_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  },
+  "cooling_kw": "not available in this building",
+  "hvac_electric_kw": {
+   "meaning": "Heat pump, evaporator fan, and circulation pump electricity",
+   "computed_from": [
+    "reaPHeaPum_y",
+    "reaPFan_y",
+    "reaPPumEmi_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  }
+ },
+ "occupancy_schedule": {
+  "occupants": 5,
+  "weekdays": "occupied before 07:00 and after 20:00; nobody at home 07:00-20:00",
+  "weekends": "occupied all day",
+  "internal_gains": "occupants only; no lighting or equipment gains"
+ },
+ "comfort_bounds": {
+  "meaning": "LowerSetp / UpperSetp are comfort bounds of the operative temperature, used to judge comfort; they are not the controller's target",
+  "lower_occupied_c": 21,
+  "lower_unoccupied_c": 15,
+  "upper_occupied_c": 24,
+  "upper_unoccupied_c": 30
+ },
+ "baseline_control_detail": [
+  "A PI controller modulates the heat pump compressor (signal 0-1) to track the zone operative temperature setpoint.",
+  "Controller setpoint = lower comfort bound + 0.2 K when occupied (21.2 degC) and + 5.5 K when unoccupied (20.5 degC).",
+  "The large unoccupied offset keeps the setback shallow (0.7 K) because the floor heating reacts slowly; the heat pump therefore also runs on weekdays during the day whenever the zone falls below 20.5 degC.",
+  "The floor-heating circulation pump and the evaporator fan switch on only while the heat pump modulation signal is above 0.",
+  "No cooling, no ventilation system, no shading."
+ ],
+ "thermal_behaviour": "Hydronic floor heating embedded in a concrete screed: large thermal mass, slow response; heat stored during occupied periods is released for hours afterwards."
+}

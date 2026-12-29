@@ -1,0 +1,107 @@
+{
+ "building": {
+  "use": "office",
+  "scope": "middle floor of a medium office building in Chicago",
+  "floor_area_m2": 1662.66,
+  "zones": [
+   "cor",
+   "nor",
+   "sou",
+   "eas",
+   "wes"
+  ],
+  "zone_height_m": 2.74,
+  "perimeter_window_to_wall_ratio": 0.33,
+  "weather": "Chicago O'Hare TMY3"
+ },
+ "hvac": {
+  "distribution": "Single-duct variable air volume with terminal reheat",
+  "heating": "Air-to-water heat pump serving the air handler and zone reheat coils",
+  "cooling": "Air-cooled chiller serving the air-handler cooling coil",
+  "heat_pump_design_load_kw": 122,
+  "chiller_design_load_kw": 101
+ },
+ "baseline_control": {
+  "occupied_hvac_hours_daily": [
+   "06:00",
+   "19:00"
+  ],
+  "occupied_heating_setpoint_c": 20,
+  "occupied_cooling_setpoint_c": 24,
+  "warmup_rule": "Warm-up can start in the 30 minutes before occupied hours when the mean zone temperature is below the occupied heating setpoint."
+ },
+ "load_composition": {
+  "heating_kw": {
+   "meaning": "Hot-water thermal power supplied at the heat pump",
+   "computed_from": [
+    "heaPum_reaFloSup_y",
+    "heaPum_reaTSup_y",
+    "heaPum_reaTRet_y"
+   ],
+   "formula": "density * specific_heat * volume_flow * (hot - cold) / 1000"
+  },
+  "cooling_kw": {
+   "meaning": "Chilled-water thermal power at the chiller",
+   "computed_from": [
+    "chi_reaFloSup_y",
+    "chi_reaTRet_y",
+    "chi_reaTSup_y"
+   ],
+   "formula": "density * specific_heat * volume_flow * (hot - cold) / 1000"
+  },
+  "hvac_electric_kw": {
+   "meaning": "Sum of modeled HVAC component electrical powers",
+   "computed_from": [
+    "chi_reaPChi_y",
+    "chi_reaPPumDis_y",
+    "heaPum_reaPHeaPum_y",
+    "heaPum_reaPPumDis_y",
+    "hvac_reaAhu_PFanSup_y",
+    "hvac_reaAhu_PPumCoo_y",
+    "hvac_reaAhu_PPumHea_y"
+   ],
+   "formula": "sum(component power in W) / 1000"
+  }
+ },
+ "occupancy_schedule": {
+  "hvac_occupied_period": "06:00-19:00 every day (no weekday/weekend difference)",
+  "design_occupancy_people_per_m2": 0.05,
+  "internal_gains": "lighting, plug loads and people, 20 W/m2 at design, following the occupancy schedule"
+ },
+ "zone_setpoints_by_mode_c": {
+  "occupied": {
+   "heating": 20,
+   "cooling": 24
+  },
+  "unoccupied_off_or_night_setback_or_setup": {
+   "heating": 12,
+   "cooling": 30
+  },
+  "warm_up_within_30_min_before_occupancy": {
+   "heating": 20,
+   "cooling": 30
+  },
+  "pre_cool_within_30_min_before_occupancy": {
+   "heating": 12,
+   "cooling": 24
+  }
+ },
+ "baseline_control_detail": [
+  "Operating mode is set by schedule (ASHRAE 2006 VAV sequence): occupied 06:00-19:00, otherwise unoccupied off, night setback (if a zone falls below 12 degC), night set-up (if a zone exceeds 30 degC), warm-up or pre-cool in the 30 minutes before occupancy.",
+  "Supply fan runs in occupied, night setback, night set-up, warm-up and pre-cool modes; off in unoccupied-off mode.",
+  "AHU supply air temperature setpoint: 12 degC in occupied and pre-cool modes; 35 degC in night setback, night set-up and warm-up modes.",
+  "One PI loop maps the supply-air temperature error to heating coil valve, cooling coil valve and outdoor-air damper in sequence; the economizer is active only when outdoor air is colder than return air (occupied, night set-up, pre-cool).",
+  "Minimum outdoor air only in occupied mode; the minimum outdoor-air damper position falls from 0.47 at 44 % fan speed to 0.32 at full speed.",
+  "Each zone box uses dual-maximum logic: one PI loop sets the damper airflow for cooling, another the reheat valve for heating; in heating the airflow goes to its heating maximum.",
+  "Duct static pressure setpoint is reset so that the most open zone damper sits at 90 %; fan speed tracks that pressure.",
+  "Freeze protection: if mixed air falls below 3 degC the heating coil valve opens fully."
+ ],
+ "zones_m2": {
+  "core": 984.7,
+  "north": 207.6,
+  "south": 207.6,
+  "east": 131.4,
+  "west": 131.4
+ },
+ "plant": "Air-to-water heat pump supplies 45 degC water to the AHU heating coil and all reheat coils; air-cooled chiller supplies 6 degC water to the cooling coil."
+}

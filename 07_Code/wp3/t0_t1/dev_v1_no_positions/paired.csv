@@ -1,0 +1,11 @@
+comparison,metric,events,blocks,difference,ci_low,ci_high
+T1 - T0,verified,19,12,0.0000,0.0000,0.0000
+T1 - T0,covered,19,12,-0.0526,-0.1458,0.0000
+T1 - T0,correct,19,12,-0.1404,-0.3125,-0.0151
+T1 - T0,tokens,19,12,22449.1930,20522.6763,24173.7631
+T1 - T0,wall_s,19,12,46.1802,37.3067,54.3798
+shap_knowledge - shap_only,verified,19,12,0.0000,0.0000,0.0000
+shap_knowledge - shap_only,covered,19,12,0.0702,-0.0317,0.2105
+shap_knowledge - shap_only,correct,19,12,0.1228,0.0000,0.2632
+shap_knowledge - shap_only,tokens,19,12,373.0526,325.3911,420.8531
+shap_knowledge - shap_only,wall_s,19,12,3.3074,1.1288,5.3470

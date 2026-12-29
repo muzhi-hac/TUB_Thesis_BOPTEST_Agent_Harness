@@ -1,0 +1,2 @@
+condition,events,repeats,verified_rate,failure_rate,coverage,top1,top1_equipment,top1_false_alarm,macro_f1,cause_stability,shap_agreement,points_median,calls_median,tokens_median,tokens_p95,wall_median,wall_p95
+rules,19,1,1.0000,0.0000,1.0000,1.0000,1.0000,1.0000,1.0000,,,26.0000,6.0000,0.0000,0.0000,3.6700,3.7420

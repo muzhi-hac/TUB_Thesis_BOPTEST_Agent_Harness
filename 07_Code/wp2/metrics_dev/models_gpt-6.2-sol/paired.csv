@@ -1,0 +1,7 @@
+comparison,metric,events,blocks,difference,ci_low,ci_high
+wp2_knowledge - wp2_shap,ev_f1,18,15,0.0326,-0.0348,0.0970
+wp2_knowledge - wp2_shap,mech_f1,18,15,0.0507,-0.1215,0.2069
+wp2_knowledge - wp2_shap,physical,25,17,0.0084,-0.0040,0.0217
+wp2_knowledge - wp2_shap,correct,31,18,0.0753,-0.0953,0.2252
+wp2_knowledge - wp2_shap,tokens,31,18,312.5699,211.6431,388.9808
+wp2_knowledge - wp2_shap,wall_s,31,18,1.2342,-7.9327,10.5467

@@ -1,0 +1,9 @@
+building,model,seed,macro_f1,fault_hours_correct,normal_hours_correct
+building_1,random_forest,0,0.4755,0.4298,0.9412
+building_1,random_forest,1,0.4777,0.4167,0.9493
+building_1,random_forest,2,0.4693,0.4071,0.9519
+building_1,logistic,0,0.3645,0.4655,0.5278
+building_2,random_forest,0,0.4760,0.3586,0.9872
+building_2,random_forest,1,0.4734,0.3571,0.9888
+building_2,random_forest,2,0.4751,0.3586,0.9872
+building_2,logistic,0,0.5180,0.5300,0.6202

@@ -11,6 +11,8 @@ Research proposal: [`docs/proposal/Research_Proposal_Zeyu_Wang_v4.pdf`](docs/pro
 
 ## Status
 
+**29 December 2026:** [WP2 and WP3 development results](docs/development-results.md) · [100-call API diagnostic](07_Code/experiments/relay_diagnostic_20261229/README.md). No held-out results are reported.
+
 **Meeting 14 December 2026:** brief [`docs/meeting_2026-12-14/WP1_Brief_EN.pdf`](docs/meeting_2026-12-14/WP1_Brief_EN.pdf) (Chinese version: [`WP1_Brief_CN.pdf`](docs/meeting_2026-12-14/WP1_Brief_CN.pdf)). Meeting notes: [`Meeting_Notes_CN.md`](docs/meeting_2026-12-14/Meeting_Notes_CN.md) (Chinese). All WP1 numbers are development results on validation data; no blind test has been scored.
 
 ### Month 1 – data preparation
@@ -67,10 +69,11 @@ These are development results on validation cycles. The test weeks have not been
 - [ ] Cost measurements for the 24-hour setting
 - [ ] Data audit, third building (if needed)
 
-### Later phases
+### Explanation and agent development
 
-- [ ] WP2: SHAP-only vs. SHAP + building knowledge (development runs in progress, not in this repository yet)
-- [ ] WP3: fixed (T0) vs. agent-chosen queries (T1) (development runs in progress, not in this repository yet)
+- [x] WP2: [SHAP, building knowledge and full control knowledge](07_Code/wp2/metrics_dev/mixed_full/summary.csv)
+- [x] WP3: [fixed vs. adaptive queries](07_Code/wp3/t0_t1/dev_v2_full/summary.csv) and [tool definitions](07_Code/wp3/TOOLS.md)
+- [x] Request auditing and offline tests
 - [ ] Held-out evaluation
 - [ ] Thesis writing
 
@@ -86,7 +89,7 @@ These are development results on validation cycles. The test weeks have not been
 | `07_Code/experiments/` | Experiment scripts and results |
 | `07_Code/wp1/` | WP1 results with the 24-hour history and the classifier reference |
 | `07_Code/boptest/` | BOPTEST reproduction check and paired fault runs |
-| `07_Code/tests/` | pytest tests (53) |
+| `07_Code/tests/` | Offline and data-dependent tests |
 | `07_Code/data_audit/` | Audit scripts |
 | `07_Code/baseline/` | First LightGBM quantile baseline |
 | `07_Code/plots/` | Figure scripts |
@@ -97,6 +100,8 @@ These are development results on validation cycles. The test weeks have not been
 ```bash
 python -m venv .venv && source .venv/bin/activate
 pip install -r requirements.txt
+# offline checks, no building files or API credentials required:
+python -m pytest -q -m 'not chair_data'
 # put the data into 06_Data/ (see 06_Data/README.md), then:
 python -m pytest 07_Code/tests -v
 python 07_Code/plots/plot_split_timeline.py

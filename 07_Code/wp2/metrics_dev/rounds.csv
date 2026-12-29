@@ -1,0 +1,25 @@
+group,round1,round2,metric,events,blocks,difference,ci_low,ci_high
+"full, wp2_control",0.9032,0.8710,correct,31,18,-0.0323,-0.1111,0.0513
+"full, wp2_control",0.7739,0.7752,ev_f1,18,15,0.0013,-0.0423,0.0435
+"full, wp2_control",0.7709,0.7953,mech_f1,18,15,0.0244,-0.0675,0.1481
+"full, wp2_knowledge",0.9355,0.8280,correct,31,18,-0.1075,-0.2299,0.0000
+"full, wp2_knowledge",0.7637,0.7628,ev_f1,18,15,-0.0008,-0.0551,0.0552
+"full, wp2_knowledge",0.8817,0.6965,mech_f1,18,15,-0.1853,-0.3267,-0.0512
+"full, wp2_shap",0.8817,0.7957,correct,31,18,-0.0860,-0.1905,0.0381
+"full, wp2_shap",0.7764,0.7479,ev_f1,18,15,-0.0284,-0.0865,0.0419
+"full, wp2_shap",0.8214,0.6429,mech_f1,18,15,-0.1785,-0.3251,-0.0413
+"no_positions, wp2_control",0.8925,0.8925,correct,31,18,0.0000,-0.0556,0.0404
+"no_positions, wp2_control",0.7230,0.7223,ev_f1,18,15,-0.0008,-0.0449,0.0445
+"no_positions, wp2_control",0.7314,0.7984,mech_f1,18,15,0.0670,-0.0356,0.1857
+"no_positions, wp2_knowledge",0.9355,0.7957,correct,31,18,-0.1398,-0.3000,-0.0215
+"no_positions, wp2_knowledge",0.8048,0.7505,ev_f1,18,15,-0.0543,-0.1225,0.0072
+"no_positions, wp2_knowledge",0.8236,0.6729,mech_f1,18,15,-0.1507,-0.2914,-0.0289
+"no_positions, wp2_shap",0.9247,0.8065,correct,31,18,-0.1183,-0.2976,0.0128
+"no_positions, wp2_shap",0.7780,0.7520,ev_f1,18,15,-0.0261,-0.0728,0.0149
+"no_positions, wp2_shap",0.8294,0.7718,mech_f1,18,15,-0.0575,-0.2146,0.1193
+"both views, wp2_shap + wp2_knowledge",0.9194,0.8065,correct,31,18,-0.1129,-0.1667,-0.0679
+"both views, wp2_shap + wp2_knowledge",0.7807,0.7533,ev_f1,18,15,-0.0274,-0.0576,0.0094
+"both views, wp2_shap + wp2_knowledge",0.8390,0.6960,mech_f1,18,15,-0.1430,-0.2214,-0.0776
+"both views, wp2_control",0.8978,0.8817,correct,31,18,-0.0161,-0.0606,0.0269
+"both views, wp2_control",0.7485,0.7488,ev_f1,18,15,0.0003,-0.0235,0.0303
+"both views, wp2_control",0.7512,0.7969,mech_f1,18,15,0.0457,-0.0341,0.1561

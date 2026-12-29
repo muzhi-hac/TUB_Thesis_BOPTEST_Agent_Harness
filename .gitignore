@@ -8,3 +8,12 @@ __pycache__/
 .ipynb_checkpoints/
 .pytest_cache/
 .DS_Store
+
+# Keep local credentials, traces, and unpublished study inputs out of releases.
+.env
+.env.*
+*.jsonl
+07_Code/wp2/prompts/
+07_Code/wp2/outputs/
+07_Code/wp2/bundles/
+09_Thesis/

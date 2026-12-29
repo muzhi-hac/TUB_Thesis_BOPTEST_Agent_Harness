@@ -1,0 +1,29 @@
+n 100 http {200: 100} IDs 100 models {'gpt-6.1-sol': 100} effort {'medium': 100}
+flags {'': 83, 'answer_or_args': 10, 'short_unusual': 7}
+short 20 20 checked 20 in 16 4223 cache+ 7 missing 0 median_s 3.97
+repeat 20 20 checked 20 in 16 16 cache+ 0 missing 0 median_s 2.4
+length 20 20 checked 20 in 32 4113 cache+ 1 missing 0 median_s 4.07
+wp2 20 20 checked 0 in 2960 4682 cache+ 0 missing 0 median_s 21.84
+wp3 20 20 checked 10 in 474 4646 cache+ 1 missing 0 median_s 2.88
+input_tokens 148964 available 100
+output_tokens 20618 available 100
+cached_tokens 35840 available 100
+reasoning_tokens 544 available 100
+short inputs {17: 9, 16: 4, 4163: 4, 4223: 3}
+repeat inputs {16: 20}
+wp3 inputs {475: 1, 497: 2, 499: 4, 4646: 1, 4621: 2, 578: 1, 498: 3, 500: 2, 474: 2, 496: 1, 4643: 1}
+16 [32, 32, 32, 32]
+128 [144, 144, 144, 144]
+512 [528, 528, 528, 528]
+1536 [1553, 1553, 1553, 1553]
+4096 [4113, 4113, 4113, 4113]
+repeat: distinct payloads / answers 1 1
+wp2 nonempty 20
+short large 7 cache {0: 13, 3968: 4, 3840: 3} sum_in 29538 sum_out 248
+repeat large 0 cache {0: 20} sum_in 320 sum_out 100
+length large 0 cache {0: 19, 3968: 1} sum_in 25480 sum_out 100
+wp2 large 0 cache {0: 20} sum_in 67114 sum_out 19385
+wp3 large 4 cache {0: 19, 4480: 1} sum_in 26512 sum_out 785
+wp3 strict / equivalent 10 20
+types Counter({('message',): 76, ('function_call',): 20, ('reasoning', 'message'): 4})
+wp2 [(0, 3086, 0), (1, 3598, 0), (2, 3036, 0), (3, 3548, 0), (4, 3033, 0), (5, 3313, 0), (6, 2996, 0), (7, 3276, 0), (8, 3096, 0), (10, 2960, 0), (9, 3608, 0), (11, 3240, 0), (12, 3110, 0), (13, 3622, 0), (14, 2996, 0), (16, 2978, 0), (15, 3276, 0), (17, 3258, 0), (18, 4402, 0), (19, 4682, 0)]

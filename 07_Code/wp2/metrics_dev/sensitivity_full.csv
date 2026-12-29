@@ -1,0 +1,5 @@
+condition,ev_f1,mech_f1,physical,graph
+wp2_knowledge,0.7637,0.8817,0.9480,original
+wp2_shap,0.7764,0.8214,0.9547,original
+wp2_knowledge,0.7472,0.8941,0.9545,with airflow -> room
+wp2_shap,0.7579,0.8222,0.9583,with airflow -> room

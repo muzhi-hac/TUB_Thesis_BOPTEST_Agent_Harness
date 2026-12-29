@@ -1,0 +1,7 @@
+# Development relay diagnostic, 2026-12-29
+
+Not a thesis benchmark. 100 interleaved single-turn calls in five groups (20 each), four workers, medium effort. The WP2 smoke inputs are 10 paired legacy development prompts, not the final three-condition study. WP3 checks generated calls only; no tools were executed.
+
+All 100 responses reported the requested model and effort. Seven short questions reported 4163 or 4223 input tokens, including 3968 or 3840 cached tokens, although no tools were supplied. The 20 identical requests reported 16 each. Four WP3 calls also had unusually large inputs. This does not establish why or verify a particular backend. Ten strict tool argument differences were explicit defaults; all 20 were equivalent. WP2 nonempty answers were not graded.
+
+Run from the repository root with the thesis Python environment (including requests). Use a NEW output directory outside the repository. Run diagnose.py OUT for dry planning. Only append --live for a paid run after verifying the explicitly configured LLM_BASE_URL (including /v1), authorization for the development inputs, and the relay-specific LLM_API_KEY in your environment. Recreate the legacy WP2 prompts locally before planning; the prompts are not distributed. Never use an official provider key for a relay. Run extra.py OUT for the summary and CSVs. The aggregate summary is included; raw prompts, replies, IDs, and credentials are excluded.

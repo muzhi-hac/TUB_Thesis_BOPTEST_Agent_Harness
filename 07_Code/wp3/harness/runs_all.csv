@@ -1,0 +1,101 @@
+config,case_id,stratum,building,load,day,fault,stop,verdict,revisions,n_llm_calls,n_tool_calls,used_track_record,used_shap,used_hvac,h2_verdict,input_tokens,output_tokens,wall_s,fidelity
+vanilla,f_building_1_O1,synthetic_fault,building_1,heating_kw,Jan 15,O1,answered,EQUIPMENT_SUSPECTED,0,2,5,False,False,False,,8079,428,42.6,1.0
+vanilla,f_building_1_O2,synthetic_fault,building_1,heating_kw,Feb 12,O2,answered,"judge_error: HTTP 400 from /responses: b'{""error"":{""code"":""stream_required"",""message"":""This g",0,6,8,False,True,True,,29828,1156,63.7,0.9166666666666666
+vanilla,f_building_1_O3,synthetic_fault,building_1,heating_kw,Nov 19,O3,answered,EQUIPMENT_SUSPECTED,0,3,5,False,False,False,,9344,419,20.3,1.0
+vanilla,f_building_1_O4,synthetic_fault,building_1,cooling_kw,Jul 02,O4,answered,NORMAL_EXPLAINED,0,4,7,False,True,True,,15409,1069,34.9,1.0
+vanilla,w3_582579e5,flagged_by_detector,building_1,heating_kw,Apr 09,,answered,NORMAL_EXPLAINED,0,5,8,False,True,True,,23938,1393,13.4,0.8947368421052632
+vanilla,w3_86314f74,flagged_by_detector,building_1,heating_kw,Apr 10,,answered,EQUIPMENT_SUSPECTED,0,4,9,False,True,True,,16237,1261,64.5,1.0
+vanilla,w3_80a36974,normal_high,building_1,heating_kw,Dec 20,,answered,NO_ANOMALY,0,5,6,False,False,True,,12082,546,19.6,1.0
+vanilla,w3_0e7fe4c7,normal_low,building_1,heating_kw,Sep 29,,answered,NO_ANOMALY,0,3,4,False,False,False,,5010,291,17.1,1.0
+vanilla,w3_7b757763,normal_high,building_1,cooling_kw,Jul 06,,answered,NORMAL_EXPLAINED,0,4,7,False,True,True,,15171,939,27.8,1.0
+vanilla,w3_29d70d46,normal_low,building_1,cooling_kw,Oct 24,,answered,EQUIPMENT_SUSPECTED,0,4,6,False,False,True,,11376,516,17.1,1.0
+vanilla,w3_b1d7cf0b,flagged_by_detector,building_1,hvac_electric_kw,Apr 09,,answered,EQUIPMENT_SUSPECTED,0,4,6,False,False,True,,14458,631,22.8,1.0
+vanilla,w3_6db45a3f,normal_high,building_1,hvac_electric_kw,Dec 20,,answered,NORMAL_EXPLAINED,0,4,7,False,True,True,,15453,1076,38.6,1.0
+vanilla,w3_b64b4e14,normal_low,building_1,hvac_electric_kw,Oct 23,,answered,NORMAL_EXPLAINED,0,4,7,False,True,True,,15698,1086,61.2,1.0
+vanilla,f_building_2_R1,synthetic_fault,building_2,heating_kw,Jan 15,R1,answered,NORMAL_EXPLAINED,0,3,4,False,False,False,,4426,376,25.8,1.0
+vanilla,f_building_2_R2,synthetic_fault,building_2,heating_kw,Feb 12,R2,answered,EQUIPMENT_SUSPECTED,0,5,7,False,False,True,,13128,610,22.6,1.0
+vanilla,f_building_2_R3,synthetic_fault,building_2,heating_kw,Nov 19,R3,answered,NORMAL_EXPLAINED,0,4,8,False,True,True,,12397,942,32.0,1.0
+vanilla,f_building_2_R4,synthetic_fault,building_2,heating_kw,Oct 22,R4,answered,NORMAL_EXPLAINED,0,5,8,False,True,True,,12991,1429,86.5,1.0
+vanilla,w3_04b48037,flagged_by_detector,building_2,heating_kw,Mar 17,,answered,EQUIPMENT_SUSPECTED,0,2,4,False,False,False,,3392,333,9.5,1.0
+vanilla,w3_4d44580c,flagged_by_detector,building_2,heating_kw,Aug 28,,answered,NORMAL_EXPLAINED,0,4,8,False,True,True,,10349,1042,8.5,1.0
+vanilla,w3_00deeb14,flagged_by_detector,building_2,heating_kw,Aug 30,,answered,NORMAL_EXPLAINED,0,3,4,False,False,False,,4426,393,12.3,1.0
+vanilla,w3_31c151a2,normal_low,building_2,heating_kw,Jul 04,,answered,NO_ANOMALY,0,3,4,False,False,False,,4426,263,11.4,1.0
+vanilla,w3_14aa3b45,flagged_by_detector,building_2,hvac_electric_kw,Mar 16,,answered,EQUIPMENT_SUSPECTED,0,4,7,False,True,True,,10955,630,19.3,1.0
+vanilla,w3_6217a65f,flagged_by_detector,building_2,hvac_electric_kw,Aug 28,,answered,NORMAL_EXPLAINED,0,4,8,False,True,True,,10505,1088,32.0,1.0
+vanilla,w3_1a91e84c,normal_high,building_2,hvac_electric_kw,Jan 17,,answered,NORMAL_EXPLAINED,0,3,5,False,True,False,,6446,434,12.4,1.0
+vanilla,w3_cba78f6d,normal_low,building_2,hvac_electric_kw,Jul 04,,answered,NO_ANOMALY,0,4,8,False,True,True,,12103,794,8.9,1.0
+H1,f_building_1_O1,synthetic_fault,building_1,heating_kw,Jan 15,O1,answered,EQUIPMENT_SUSPECTED,0,5,7,True,False,True,,19200,633,53.6,1.0
+H1,f_building_1_O2,synthetic_fault,building_1,heating_kw,Feb 12,O2,answered,NORMAL_EXPLAINED,0,3,5,True,True,False,,5341,424,17.2,1.0
+H1,f_building_1_O3,synthetic_fault,building_1,heating_kw,Nov 19,O3,answered,EQUIPMENT_SUSPECTED,0,4,8,True,True,True,,24966,682,22.2,1.0
+H1,f_building_1_O4,synthetic_fault,building_1,cooling_kw,Jul 02,O4,answered,NORMAL_EXPLAINED,0,3,8,True,True,True,,16872,1266,78.1,0.9166666666666666
+H1,w3_582579e5,flagged_by_detector,building_1,heating_kw,Apr 09,,answered,"judge_error: HTTP 400 from /responses: b'{""error"":{""code"":""stream_required"",""message"":""This g",0,4,8,True,True,True,,24724,774,26.0,1.0
+H1,w3_86314f74,flagged_by_detector,building_1,heating_kw,Apr 10,,answered,NORMAL_EXPLAINED,0,5,8,True,True,True,,20383,1334,47.7,0.84
+H1,w3_80a36974,normal_high,building_1,heating_kw,Dec 20,,answered,NORMAL_EXPLAINED,0,4,7,True,True,True,,12220,567,21.4,1.0
+H1,w3_0e7fe4c7,normal_low,building_1,heating_kw,Sep 29,,answered,NO_ANOMALY,0,3,6,True,False,False,,15996,384,14.2,1.0
+H1,w3_7b757763,normal_high,building_1,cooling_kw,Jul 06,,answered,NO_ANOMALY,0,4,8,True,True,True,,24677,696,34.9,1.0
+H1,w3_29d70d46,normal_low,building_1,cooling_kw,Oct 24,,answered,NORMAL_EXPLAINED,0,4,6,True,True,False,,9560,663,28.6,1.0
+H1,w3_b1d7cf0b,flagged_by_detector,building_1,hvac_electric_kw,Apr 09,,answered,NORMAL_EXPLAINED,0,5,8,True,True,True,,19894,1328,45.3,0.9615384615384616
+H1,w3_6db45a3f,normal_high,building_1,hvac_electric_kw,Dec 20,,answered,NORMAL_EXPLAINED,0,3,6,True,False,False,,16022,452,27.8,1.0
+H1,w3_b64b4e14,normal_low,building_1,hvac_electric_kw,Oct 23,,answered,NORMAL_EXPLAINED,0,3,7,True,False,True,,16814,638,25.2,1.0
+H1,f_building_2_R1,synthetic_fault,building_2,heating_kw,Jan 15,R1,answered,NORMAL_EXPLAINED,0,5,10,True,True,True,,14298,1188,44.4,0.9545454545454546
+H1,f_building_2_R2,synthetic_fault,building_2,heating_kw,Feb 12,R2,answered,EQUIPMENT_SUSPECTED,0,4,7,True,False,True,,14414,663,20.7,1.0
+H1,f_building_2_R3,synthetic_fault,building_2,heating_kw,Nov 19,R3,answered,EQUIPMENT_SUSPECTED,0,5,8,True,True,True,,14399,1259,78.2,1.0
+H1,f_building_2_R4,synthetic_fault,building_2,heating_kw,Oct 22,R4,answered,NORMAL_EXPLAINED,0,3,6,True,False,False,,9148,518,16.9,1.0
+H1,w3_04b48037,flagged_by_detector,building_2,heating_kw,Mar 17,,answered,EQUIPMENT_SUSPECTED,0,3,5,True,False,False,,6555,454,20.7,1.0
+H1,w3_4d44580c,flagged_by_detector,building_2,heating_kw,Aug 28,,answered,NORMAL_EXPLAINED,0,5,7,True,False,True,,13443,700,22.3,1.0
+H1,w3_00deeb14,flagged_by_detector,building_2,heating_kw,Aug 30,,answered,EQUIPMENT_SUSPECTED,0,3,6,True,False,False,,9148,463,26.4,1.0
+H1,w3_31c151a2,normal_low,building_2,heating_kw,Jul 04,,answered,NO_ANOMALY,0,10,9,True,False,True,,176947,1253,57.1,1.0
+H1,w3_14aa3b45,flagged_by_detector,building_2,hvac_electric_kw,Mar 16,,answered,EQUIPMENT_SUSPECTED,0,2,5,True,False,False,,3827,462,13.2,1.0
+H1,w3_6217a65f,flagged_by_detector,building_2,hvac_electric_kw,Aug 28,,answered,NORMAL_EXPLAINED,0,5,8,True,True,True,,14281,1202,39.7,1.0
+H1,w3_1a91e84c,normal_high,building_2,hvac_electric_kw,Jan 17,,answered,NORMAL_EXPLAINED,0,4,8,True,True,True,,9941,977,35.5,0.95
+H1,w3_cba78f6d,normal_low,building_2,hvac_electric_kw,Jul 04,,answered,EQUIPMENT_SUSPECTED,0,4,7,True,False,True,,11525,535,24.6,1.0
+H2,f_building_1_O1,synthetic_fault,building_1,heating_kw,Jan 15,O1,answered,NORMAL_EXPLAINED,0,4,8,False,True,True,deviation explained by normal operation or model error,26690,1700,136.4,1.0
+H2,f_building_1_O2,synthetic_fault,building_1,heating_kw,Feb 12,O2,answered,NO_ANOMALY,1,5,7,False,True,True,no anomaly,23137,1423,44.0,1.0
+H2,f_building_1_O3,synthetic_fault,building_1,heating_kw,Nov 19,O3,answered,EQUIPMENT_SUSPECTED,0,4,6,False,False,True,possible equipment or control problem,17182,857,26.0,1.0
+H2,f_building_1_O4,synthetic_fault,building_1,cooling_kw,Jul 02,O4,answered,NORMAL_EXPLAINED,1,5,7,False,True,True,deviation explained by normal operation or model error,24042,1515,45.1,0.9090909090909091
+H2,w3_582579e5,flagged_by_detector,building_1,heating_kw,Apr 09,,answered,EQUIPMENT_SUSPECTED,0,4,7,False,True,True,possible equipment or control problem,15402,944,52.7,1.0
+H2,w3_86314f74,flagged_by_detector,building_1,heating_kw,Apr 10,,answered,EQUIPMENT_SUSPECTED,0,2,4,False,False,False,possible equipment or control problem,3992,520,18.7,1.0
+H2,w3_80a36974,normal_high,building_1,heating_kw,Dec 20,,answered,NO_ANOMALY,0,4,6,False,True,True,no anomaly,14687,730,27.9,1.0
+H2,w3_0e7fe4c7,normal_low,building_1,heating_kw,Sep 29,,answered,NO_ANOMALY,0,2,5,False,False,False,no anomaly,8160,426,14.5,1.0
+H2,w3_7b757763,normal_high,building_1,cooling_kw,Jul 06,,answered,NO_ANOMALY,0,2,5,False,True,False,no anomaly,4216,579,17.4,1.0
+H2,w3_29d70d46,normal_low,building_1,cooling_kw,Oct 24,,answered,NORMAL_EXPLAINED,0,3,6,False,False,True,deviation explained by normal operation or model error,16288,1065,57.8,1.0
+H2,w3_b1d7cf0b,flagged_by_detector,building_1,hvac_electric_kw,Apr 09,,answered,EQUIPMENT_SUSPECTED,0,2,5,False,True,False,possible equipment or control problem,4290,652,19.3,1.0
+H2,w3_6db45a3f,normal_high,building_1,hvac_electric_kw,Dec 20,,answered,NORMAL_EXPLAINED,1,5,7,False,True,True,deviation explained by normal operation or model error,23773,1726,52.3,1.0
+H2,w3_b64b4e14,normal_low,building_1,hvac_electric_kw,Oct 23,,answered,NORMAL_EXPLAINED,0,2,5,False,True,False,no anomaly,4234,612,17.3,1.0
+H2,f_building_2_R1,synthetic_fault,building_2,heating_kw,Jan 15,R1,answered,NORMAL_EXPLAINED,0,2,4,False,False,False,deviation explained by normal operation or model error,3529,490,23.9,1.0
+H2,f_building_2_R2,synthetic_fault,building_2,heating_kw,Feb 12,R2,answered,EQUIPMENT_SUSPECTED,0,5,10,False,True,True,possible equipment or control problem,17855,1156,109.0,1.0
+H2,f_building_2_R3,synthetic_fault,building_2,heating_kw,Nov 19,R3,answered,EQUIPMENT_SUSPECTED,0,5,7,False,False,True,deviation explained by normal operation or model error,46349,5421,106.0,1.0
+H2,f_building_2_R4,synthetic_fault,building_2,heating_kw,Oct 22,R4,answered,NORMAL_EXPLAINED,0,2,4,False,False,False,deviation explained by normal operation or model error,3529,500,18.3,1.0
+H2,w3_04b48037,flagged_by_detector,building_2,heating_kw,Mar 17,,llm_error,,0,0,0,False,False,False,,0,0,40.4,
+H2,w3_4d44580c,flagged_by_detector,building_2,heating_kw,Aug 28,,answered,EQUIPMENT_SUSPECTED,0,5,8,False,True,True,possible equipment or control problem,16271,1560,86.8,1.0
+H2,w3_00deeb14,flagged_by_detector,building_2,heating_kw,Aug 30,,answered,EQUIPMENT_SUSPECTED,0,6,7,False,False,True,possible equipment or control problem,15274,754,25.2,1.0
+H2,w3_31c151a2,normal_low,building_2,heating_kw,Jul 04,,answered,NORMAL_EXPLAINED,1,5,6,False,False,True,no anomaly,14056,1242,37.8,1.0
+H2,w3_14aa3b45,flagged_by_detector,building_2,hvac_electric_kw,Mar 16,,answered,NORMAL_EXPLAINED,0,4,8,False,True,True,deviation explained by normal operation or model error,10219,1087,37.6,1.0
+H2,w3_6217a65f,flagged_by_detector,building_2,hvac_electric_kw,Aug 28,,answered,EQUIPMENT_SUSPECTED,0,2,5,False,False,False,possible equipment or control problem,4803,582,16.1,1.0
+H2,w3_1a91e84c,normal_high,building_2,hvac_electric_kw,Jan 17,,answered,NO_ANOMALY,0,2,5,False,True,False,no anomaly,3821,502,14.6,1.0
+H2,w3_cba78f6d,normal_low,building_2,hvac_electric_kw,Jul 04,,answered,NO_ANOMALY,0,4,7,False,False,True,no anomaly,12153,764,25.8,1.0
+All,f_building_1_O1,synthetic_fault,building_1,heating_kw,Jan 15,O1,answered,EQUIPMENT_SUSPECTED,2,5,7,True,False,True,possible equipment or control problem,45160,1450,68.0,0.8333333333333334
+All,f_building_1_O2,synthetic_fault,building_1,heating_kw,Feb 12,O2,answered,NORMAL_EXPLAINED,2,6,6,True,True,False,no anomaly,20151,1943,23.7,0.9090909090909091
+All,f_building_1_O3,synthetic_fault,building_1,heating_kw,Nov 19,O3,answered,EQUIPMENT_SUSPECTED,2,6,9,True,False,True,possible equipment or control problem,37327,2742,108.5,1.0
+All,f_building_1_O4,synthetic_fault,building_1,cooling_kw,Jul 02,O4,answered,NORMAL_EXPLAINED,1,5,6,True,True,False,no anomaly,14646,1439,50.8,1.0
+All,w3_582579e5,flagged_by_detector,building_1,heating_kw,Apr 09,,answered,NORMAL_EXPLAINED,2,7,9,True,True,True,deviation explained by normal operation or model error,43543,2722,83.0,0.9285714285714286
+All,w3_86314f74,flagged_by_detector,building_1,heating_kw,Apr 10,,answered,EQUIPMENT_SUSPECTED,0,3,6,True,False,False,possible equipment or control problem,16394,655,20.6,0.7777777777777778
+All,w3_80a36974,normal_high,building_1,heating_kw,Dec 20,,answered,NORMAL_EXPLAINED,2,6,7,True,True,True,no anomaly,30756,2047,61.2,1.0
+All,w3_0e7fe4c7,normal_low,building_1,heating_kw,Sep 29,,answered,"judge_error: HTTP 400 from /responses: b'{""error"":{""code"":""stream_required"",""message"":""This g",0,3,5,True,False,False,no anomaly,7838,524,19.5,0.8333333333333334
+All,w3_7b757763,normal_high,building_1,cooling_kw,Jul 06,,answered,NO_ANOMALY,0,3,7,True,False,True,no anomaly,21778,529,18.2,1.0
+All,w3_29d70d46,normal_low,building_1,cooling_kw,Oct 24,,answered,NORMAL_EXPLAINED,0,4,7,True,True,True,no anomaly,15442,825,12.2,1.0
+All,w3_b1d7cf0b,flagged_by_detector,building_1,hvac_electric_kw,Apr 09,,answered,EQUIPMENT_SUSPECTED,0,7,13,True,True,True,possible equipment or control problem,87168,7315,106.4,0.8571428571428571
+All,w3_6db45a3f,normal_high,building_1,hvac_electric_kw,Dec 20,,answered,NORMAL_EXPLAINED,0,3,6,True,False,True,deviation explained by normal operation or model error,13301,1191,73.9,1.0
+All,w3_b64b4e14,normal_low,building_1,hvac_electric_kw,Oct 23,,answered,NORMAL_EXPLAINED,0,3,8,True,False,True,deviation explained by normal operation or model error,17580,1327,83.0,1.0
+All,f_building_2_R1,synthetic_fault,building_2,heating_kw,Jan 15,R1,answered,NORMAL_EXPLAINED,0,3,6,True,False,False,deviation explained by normal operation or model error,9436,629,25.3,1.0
+All,f_building_2_R2,synthetic_fault,building_2,heating_kw,Feb 12,R2,answered,EQUIPMENT_SUSPECTED,0,4,7,True,False,True,possible equipment or control problem,12735,1256,116.9,1.0
+All,f_building_2_R3,synthetic_fault,building_2,heating_kw,Nov 19,R3,answered,NORMAL_EXPLAINED,1,6,10,True,True,True,deviation explained by normal operation or model error,23065,1823,47.9,1.0
+All,f_building_2_R4,synthetic_fault,building_2,heating_kw,Oct 22,R4,answered,NO_ANOMALY,0,2,5,True,False,False,no anomaly,4003,543,28.2,1.0
+All,w3_04b48037,flagged_by_detector,building_2,heating_kw,Mar 17,,answered,EQUIPMENT_SUSPECTED,0,2,6,True,False,False,possible equipment or control problem,5265,610,22.4,1.0
+All,w3_4d44580c,flagged_by_detector,building_2,heating_kw,Aug 28,,answered,EQUIPMENT_SUSPECTED,0,3,8,True,True,True,possible equipment or control problem,10669,1362,81.1,1.0
+All,w3_00deeb14,flagged_by_detector,building_2,heating_kw,Aug 30,,answered,NORMAL_EXPLAINED,1,5,9,True,False,True,deviation explained by normal operation or model error,16851,1723,47.7,1.0
+All,w3_31c151a2,normal_low,building_2,heating_kw,Jul 04,,llm_error,,0,3,7,True,False,True,,5617,291,109.7,
+All,w3_14aa3b45,flagged_by_detector,building_2,hvac_electric_kw,Mar 16,,answered,EQUIPMENT_SUSPECTED,0,4,7,True,False,True,possible equipment or control problem,12572,881,28.6,1.0
+All,w3_6217a65f,flagged_by_detector,building_2,hvac_electric_kw,Aug 28,,answered,NORMAL_EXPLAINED,1,5,8,True,True,True,deviation explained by normal operation or model error,16747,1782,51.7,1.0
+All,w3_1a91e84c,normal_high,building_2,hvac_electric_kw,Jan 17,,answered,NO_ANOMALY,0,4,6,True,True,False,no anomaly,8657,839,27.4,1.0
+All,w3_cba78f6d,normal_low,building_2,hvac_electric_kw,Jul 04,,answered,NO_ANOMALY,0,3,6,True,False,False,no anomaly,9462,509,17.5,1.0

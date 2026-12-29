@@ -1,0 +1,19 @@
+comparison,metric,events,blocks,difference,ci_low,ci_high
+wp2_knowledge - wp2_shap,ev_f1,11,10,-0.0322,-0.0866,0.0124
+wp2_knowledge - wp2_shap,mech_f1,11,10,0.0386,-0.0833,0.1856
+wp2_knowledge - wp2_shap,physical,11,10,-0.0178,-0.0606,0.0168
+wp2_knowledge - wp2_shap,correct,12,10,-0.0000,-0.1818,0.1795
+wp2_knowledge - wp2_shap,tokens,12,10,482.9444,295.1325,739.5479
+wp2_knowledge - wp2_shap,wall_s,12,10,1.8019,-12.1619,14.1688
+wp2_control - wp2_shap,ev_f1,11,10,0.0033,-0.0440,0.0712
+wp2_control - wp2_shap,mech_f1,11,10,-0.0520,-0.2668,0.0744
+wp2_control - wp2_shap,physical,10,9,0.0119,-0.0072,0.0380
+wp2_control - wp2_shap,correct,12,10,-0.0833,-0.2727,0.0000
+wp2_control - wp2_shap,tokens,12,10,1947.1389,1756.7908,2093.9321
+wp2_control - wp2_shap,wall_s,12,10,6.3453,-8.3940,20.6432
+wp2_control - wp2_knowledge,ev_f1,11,10,0.0354,-0.0218,0.1091
+wp2_control - wp2_knowledge,mech_f1,11,10,-0.0906,-0.3186,0.0898
+wp2_control - wp2_knowledge,physical,10,9,0.0315,0.0053,0.0736
+wp2_control - wp2_knowledge,correct,12,10,-0.0833,-0.3077,0.1515
+wp2_control - wp2_knowledge,tokens,12,10,1464.1944,1175.1283,1673.2564
+wp2_control - wp2_knowledge,wall_s,12,10,4.5433,-3.2425,13.4210
